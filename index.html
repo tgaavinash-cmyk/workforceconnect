@@ -1,0 +1,290 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Workforce Connect Solutions</title>
+    <!-- Bootstrap Icons CDN -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <div class="header-inner">
+        <a href="index.html" class="brand">
+            <img src="logos/Logo.webp" alt="Workforce Connect Solutions Logo" class="logo">
+            <span class="brand-title">Workforce Connect Solutions</span>
+        </a>
+
+        <button type="button" class="menu-toggle" id="menuToggle" aria-label="Toggle Menu">
+            <i class="bi bi-list"></i>
+        </button>
+
+        <nav class="navbar" id="navbar">
+            <a href="#how-it-works">How It Works</a>
+            <a href="#hiring-partners">Hiring Partners</a>
+            <a href="#alumni">Alumni</a>
+            <a href="#about-us">About Us</a>
+            <a href="#faq">FAQ</a>
+        </nav>
+    </div>
+</header>
+
+<section class="hero">
+    <h1>Connecting Talent with Opportunity.</h1>
+    <p>We help companies hire pre-vetted tech talent within 48–72 hours and support candidates in landing the right career opportunities.</p>
+
+    <div class="hero-btns">
+        <a href="https://forms.gle/tR4vbCAy1HLBaNLm8" target="_blank" rel="noopener" class="btn hire">Hire Talent</a>
+        <a href="https://forms.gle/Kh4UdKRPMMoRcLZt7" target="_blank" rel="noopener" class="btn job">Apply for Jobs</a>
+    </div>
+</section>
+
+<section id="how-it-works">
+    <h2 class="section-title">How It Works</h2>
+    <div class="cards">
+        <div class="card">
+            <h3>1. Share Requirement or Profile</h3>
+            <p>Employers submit their job description and tech stack; candidates register their resume and portfolio.</p>
+        </div>
+        <div class="card">
+            <h3>2. Skill Assessment &amp; Screening</h3>
+            <p>We screen profiles for role-specific skills, hands-on experience, and interview readiness before sharing them with employers.</p>
+        </div>
+        <div class="card">
+            <h3>3. Shortlist, Interviews &amp; Placement</h3>
+            <p>Employers receive shortlisted profiles within 48–72 hours, conduct interviews quickly, and finalize offers with dedicated onboarding support.</p>
+        </div>
+    </div>
+</section>
+
+<section id="hiring-partners">
+    <h2 class="section-title">Hiring Partners</h2>
+    <p class="section-desc">Trusted by growing startups, IT service firms, and product engineering teams across India.</p>
+
+    <div class="partner-marquee" aria-label="Hiring partner logos">
+        <div class="marquee-track">
+            <!-- Group 1 -->
+            <div class="marquee-group">
+                <div class="partner-logo">
+                    <img src="logos/rocketlane.webp" alt="Rocketlane" loading="lazy" onerror="this.style.display='none'; this.nextElementSibling.style.display='inline-block';">
+                    <span class="partner-fallback">Rocketlane</span>
+                </div>
+                <div class="partner-logo">
+                    <img src="logos/yubi.webp" alt="Yubi" loading="lazy" onerror="this.style.display='none'; this.nextElementSibling.style.display='inline-block';">
+                    <span class="partner-fallback">Yubi</span>
+                </div>
+                <div class="partner-logo">
+                    <img src="logos/m2p.webp" alt="M2P Fintech" loading="lazy" onerror="this.style.display='none'; this.nextElementSibling.style.display='inline-block';">
+                    <span class="partner-fallback">M2P Fintech</span>
+                </div>
+                <div class="partner-logo">
+                    <img src="logos/stockgro.webp" alt="StockGro" loading="lazy" onerror="this.style.display='none'; this.nextElementSibling.style.display='inline-block';">
+                    <span class="partner-fallback">StockGro</span>
+                </div>
+                <div class="partner-logo">
+                    <img src="logos/accenture.png" alt="Accenture" loading="lazy" onerror="this.style.display='none'; this.nextElementSibling.style.display='inline-block';">
+                    <span class="partner-fallback">Accenture</span>
+                </div>
+                <div class="partner-logo">
+                    <img src="logos/Capgemini.webp" alt="Capgemini" loading="lazy" onerror="this.style.display='none'; this.nextElementSibling.style.display='inline-block';">
+                    <span class="partner-fallback">Capgemini</span>
+                </div>
+                <div class="partner-logo">
+                    <img src="logos/Infosys.webp" alt="Infosys" loading="lazy" onerror="this.style.display='none'; this.nextElementSibling.style.display='inline-block';">
+                    <span class="partner-fallback">Infosys</span>
+                </div>
+                <div class="partner-logo">
+                    <img src="logos/wipro.jfif" alt="Wipro" loading="lazy" onerror="this.style.display='none'; this.nextElementSibling.style.display='inline-block';">
+                    <span class="partner-fallback">Wipro</span>
+                </div>
+                <div class="partner-logo">
+                    <img src="logos/turnix.webp" alt="Turnix" loading="lazy" onerror="this.style.display='none'; this.nextElementSibling.style.display='inline-block';">
+                    <span class="partner-fallback">Turnix</span>
+                </div>
+            </div>
+
+            <!-- Group 2 (duplicate for seamless infinite loop) -->
+            <div class="marquee-group" aria-hidden="true">
+                <div class="partner-logo">
+                    <img src="logos/rocketlane.webp" alt="" loading="lazy" onerror="this.style.display='none'; this.nextElementSibling.style.display='inline-block';">
+                    <span class="partner-fallback">Rocketlane</span>
+                </div>
+                <div class="partner-logo">
+                    <img src="logos/yubi.webp" alt="" loading="lazy" onerror="this.style.display='none'; this.nextElementSibling.style.display='inline-block';">
+                    <span class="partner-fallback">Yubi</span>
+                </div>
+                <div class="partner-logo">
+                    <img src="logos/m2p.webp" alt="" loading="lazy" onerror="this.style.display='none'; this.nextElementSibling.style.display='inline-block';">
+                    <span class="partner-fallback">M2P Fintech</span>
+                </div>
+                <div class="partner-logo">
+                    <img src="logos/stockgro.webp" alt="" loading="lazy" onerror="this.style.display='none'; this.nextElementSibling.style.display='inline-block';">
+                    <span class="partner-fallback">StockGro</span>
+                </div>
+                <div class="partner-logo">
+                    <img src="logos/accenture.png" alt="" loading="lazy" onerror="this.style.display='none'; this.nextElementSibling.style.display='inline-block';">
+                    <span class="partner-fallback">Accenture</span>
+                </div>
+                <div class="partner-logo">
+                    <img src="logos/Capgemini.webp" alt="" loading="lazy" onerror="this.style.display='none'; this.nextElementSibling.style.display='inline-block';">
+                    <span class="partner-fallback">Capgemini</span>
+                </div>
+                <div class="partner-logo">
+                    <img src="logos/Infosys.webp" alt="" loading="lazy" onerror="this.style.display='none'; this.nextElementSibling.style.display='inline-block';">
+                    <span class="partner-fallback">Infosys</span>
+                </div>
+                <div class="partner-logo">
+                    <img src="logos/wipro.jfif" alt="" loading="lazy" onerror="this.style.display='none'; this.nextElementSibling.style.display='inline-block';">
+                    <span class="partner-fallback">Wipro</span>
+                </div>
+                <div class="partner-logo">
+                    <img src="logos/turnix.webp" alt="" loading="lazy" onerror="this.style.display='none'; this.nextElementSibling.style.display='inline-block';">
+                    <span class="partner-fallback">Turnix</span>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section id="alumni">
+    <h2 class="section-title">Alumni &amp; Placements</h2>
+    <div class="cards">
+        <div class="card candidate">
+            <h3>MERN Stack &amp; Frontend</h3>
+            <p>Placed across full-stack developer roles in Bengaluru, Pune, and remote product teams.</p>
+        </div>
+        <div class="card employer">
+            <h3>Java, Python &amp; QA Automation</h3>
+            <p>Graduates and early-career engineers hired into backend, API testing, and SDET positions.</p>
+        </div>
+        <div class="card jobs">
+            <h3>Data Analytics &amp; Non-IT</h3>
+            <p>Candidates working in SQL/BI analyst and business operations roles with partner companies.</p>
+        </div>
+    </div>
+</section>
+
+<section id="about-us">
+    <h2 class="section-title">About Us</h2>
+    <p>
+        Workforce Connect Solutions is a recruitment, placement, and technology training consultancy dedicated to bridging the gap between skilled talent and hiring organizations. We support companies in hiring qualified professionals across Non-IT and IT domains like Software Development, QA Automation Testing, Java Development, MERN Stack, Data Analytics, Python, and emerging technologies.
+    </p>
+</section>
+
+<section>
+    <h2 class="section-title">Our Services</h2>
+    <div class="cards">
+        <div class="card employer">
+            <h3>For Employers</h3>
+            <ul>
+                <li>Permanent Hiring</li>
+                <li>Bulk Hiring</li>
+                <li>Campus Recruitment</li>
+                <li>Tech Talent Acquisition</li>
+            </ul>
+        </div>
+
+        <div class="card candidate">
+            <h3>For Candidates</h3>
+            <ul>
+                <li>Job Opportunities</li>
+                <li>Interview Preparation</li>
+                <li>Resume Guidance</li>
+                <li>Placement Assistance</li>
+                <li>Internship Opportunities</li>
+            </ul>
+        </div>
+    </div>
+</section>
+
+<section>
+    <h2 class="section-title">Get Started</h2>
+    <div class="cards">
+        <div class="card hiring">
+            <h3>Contact Us for Hiring</h3>
+            <p>Share your hiring requirement and our team will connect with you.</p>
+            <br>
+            <a href="https://forms.gle/tR4vbCAy1HLBaNLm8" target="_blank" rel="noopener" class="btn hire">Submit Hiring Requirement</a>
+        </div>
+
+        <div class="card jobs">
+            <h3>Apply for Jobs</h3>
+            <p>Register your profile and get notified about suitable opportunities.</p>
+            <br>
+            <a href="https://forms.gle/Kh4UdKRPMMoRcLZt7" target="_blank" rel="noopener" class="btn job">Register Now</a>
+        </div>
+    </div>
+    <p class="small-note">All submissions are collected securely through Google Forms.</p>
+</section>
+
+<section id="faq">
+    <h2 class="section-title">FAQ</h2>
+    <div class="faq-list">
+        <div class="faq-item">
+            <button type="button" class="faq-question">How fast do employers receive shortlisted candidates? <span>+</span></button>
+            <div class="faq-answer">We deliver a pre-vetted shortlist within 48–72 hours after receiving your job description.</div>
+        </div>
+        <div class="faq-item">
+            <button type="button" class="faq-question">Is it free for candidates to apply for jobs? <span>+</span></button>
+            <div class="faq-answer">Yes, applying for open roles and interviewing is 100% free upfront. We operate on a Pay-After-Placement model—you don’t pay anything until you successfully land a job through us and receive your official offer letter.</div>
+        </div>
+        <div class="faq-item">
+            <button type="button" class="faq-question">How does the Pay-After-Placement fee work? <span>+</span></button>
+            <div class="faq-answer">Once you are hired, our placement fee is strictly capped at one month’s salary—with no hidden charges or surprise costs. Every term is kept completely transparent and documented in your written agreement before you begin. To keep things comfortable as you transition into your new role, you can pay this fee in flexible installments over up to 3 months.</div>
+        </div>
+        <div class="faq-item">
+            <button type="button" class="faq-question">How is my personal contact data used? <span>+</span></button>
+            <div class="faq-answer">Your phone number, email, and resume are used strictly for screening and matching you with relevant hiring employers.</div>
+        </div>
+    </div>
+</section>
+
+<section>
+    <h2 class="section-title">Contact Us</h2>
+    <div class="contact-box">
+        <p><strong>Email:</strong> contact@workforceconnect.co.in</p>
+        <p><strong>Phone:</strong> +91 93800 34536</p>
+        <p><strong>Website:</strong> workforceconnect.co.in</p>
+    </div>
+</section>
+
+<footer>
+    <div class="footer-links">
+        <a href="tel:+919380034536">
+            <i class="bi bi-telephone"></i> +91 93800 34536
+        </a>
+
+        <a href="https://www.linkedin.com/company/workforceconnect-solutions" target="_blank" rel="noopener">
+            <i class="bi bi-linkedin"></i> LinkedIn
+        </a>
+
+        <a href="privacy-policy.html">
+            <svg class="footer-svg" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 554 554" fill="none" aria-hidden="true">
+                <path d="M 276.5 60.5 L 94.5 143.5 V 285.3 C 94.5 402.1 159.4 449.2 276.5 492.5 C 393.6 449.2 458.5 402.1 458.5 285.3 V 143.5 Z" stroke="currentColor" stroke-width="33" stroke-linejoin="round" stroke-linecap="round"/>
+                <path d="M 227 235 V 210 A 49.5 49.5 0 0 1 326 210 V 235" stroke="currentColor" stroke-width="33" stroke-linecap="butt"/>
+                <rect x="194" y="244" width="165" height="132.5" rx="16.5" ry="16.5" stroke="currentColor" stroke-width="33" stroke-linejoin="round"/>
+                <circle cx="276.5" cy="310" r="16.5" fill="currentColor"/>
+            </svg>
+            Privacy Policy
+        </a>
+
+        <a href="terms.html">
+            <svg class="footer-svg" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path>
+                <polyline points="14 2 14 8 20 8"></polyline>
+                <line x1="16" y1="13" x2="8" y2="13"></line>
+                <line x1="16" y1="17" x2="8" y2="17"></line>
+                <polyline points="10 9 9 9 8 9"></polyline>
+            </svg>
+            Terms &amp; Conditions
+        </a>
+    </div>
+
+    <p class="copyright">&copy; 2026 Workforce Connect Solutions. All Rights Reserved.</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
